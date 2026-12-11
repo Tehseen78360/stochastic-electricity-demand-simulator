@@ -1,4 +1,4 @@
-# LESCO Stochastic Electricity Demand Simulator
+# Stochastic Electricity Demand Simulator
 
 A presentable Python/Streamlit digital artifact for analyzing publicly reported LESCO-area electricity indicators and exploring uncertainty with Monte Carlo simulation.
 
@@ -20,7 +20,7 @@ LESCO coverage context: Pakistan Ministry of Energy (Power Division), Yearbook 2
 
 ## Project structure
 ```
-LESCO_Stochastic_Electricity_Demand_Simulator/
+Stochastic_Electricity_Demand_Simulator/
 ├── app.py
 ├── requirements.txt
 ├── README.md
